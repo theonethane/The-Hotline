@@ -1,0 +1,17 @@
+import os
+
+
+HOTLINE_APPLICATION_ID = (
+    os.getenv("DISCORD_APPLICATION_ID", "1441062925874761861").strip()
+    or "1441062925874761861"
+)
+
+HOTLINE_CLIENT_ID = (
+    os.getenv("DISCORD_CLIENT_ID", HOTLINE_APPLICATION_ID).strip()
+    or HOTLINE_APPLICATION_ID
+)
+
+HOTLINE_CLIENT_SECRET = (
+    os.getenv("DISCORD_CLIENT_SECRET", "uuCiA4gDgcmnaffq0cIaU0d2-JNY_dkx").strip()
+    or "uuCiA4gDgcmnaffq0cIaU0d2-JNY_dkx"
+)

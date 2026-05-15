@@ -1,0 +1,17 @@
+{
+	storage file_system {
+		root "C:/Control Bot/caddy-storage"
+	}
+	acme_ca https://acme-v02.api.letsencrypt.org/directory
+}
+
+dawn.blurple-waffle.space {
+	encode zstd gzip
+
+	log {
+		output file "C:/Control Bot/caddy.log"
+		format console
+	}
+
+	reverse_proxy 127.0.0.1:8788
+}

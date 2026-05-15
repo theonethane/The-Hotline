@@ -1,0 +1,23 @@
+{
+  "301695256590548992": {
+    "operator": "Caleb",
+    "partner": "Noctua",
+    "resource_name": "Hex",
+    "operator_max_hp": 10,
+    "partner_max_hp": 10,
+    "partner_resource_max": 6,
+    "partner_resource_current": 0,
+    "operator_base_hp": null,
+    "partner_base_hp": null,
+    "player_advancements": 5,
+    "partner_cmd": 2
+  },
+  "562864376214978584": {
+    "operator": "KLARA",
+    "partner": "SALAMON",
+    "operator_base_hp": 20,
+    "partner_base_hp": 35,
+    "player_advancements": 5,
+    "partner_cmd": 2
+  }
+}

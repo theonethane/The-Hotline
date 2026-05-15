@@ -1,0 +1,74 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Bundled/local Python runtime
+DLLs/
+Lib/
+include/
+runtime/
+python.exe
+pythonw.exe
+python3.dll
+python312.dll
+vcruntime*.dll
+
+# Local state and backups
+backups/
+caddy-storage/
+databases/
+*.db
+*.sqlite3
+
+# Logs
+*.log
+*.err
+*.out
+
+# Temporary and debug artifacts
+.codex-write-check/
+tmp_*/
+tmp_*
+tmp-*/
+tmp-*
+__pycache__/
+rendered_page.html
+rendered_script.js
+edge_dump_*.html
+edge_dump_*.js
+(total_pages
+0
+1
+2
+bool
+str
+list[nextcord.SelectOption]
+nextcord.Embed
+7.15 backup
+7.21 backup imgur broken
+7.23 broken character view
+7.26 post done
+7.26 update
+a48B3z3.png
+One-Off Embed .txt
+directory_global_tablet.png
+outlooks_mobile.png
+techniques_mobile*.png
+techniques_tablet.png
+npc_antagonist_edges_mobile*.png
+npc_antagonist_edges_tablet*.png
+The Hotline/
+
+# Local secrets/config
+.env
+.env.*
+webhooks.json
+webhook-channelid.json
+imgur.txt
+
+# Local workbook/source data
+CONTROL Master Sheet.xlsx
+DAWN The RPG.pdf
+Doc/
+lavalink/
+list\[nextcord.SelectOption\]
